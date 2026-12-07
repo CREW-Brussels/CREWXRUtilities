@@ -17,4 +17,4 @@ void FCREWXREditorModule::ShutdownModule()
 
 #undef LOCTEXT_NAMESPACE
 	
-IMPLEMENT_MODULE(FCREWXREditorModule, CREWXRFramework)
+IMPLEMENT_MODULE(FCREWXREditorModule, CREWXREditor)
